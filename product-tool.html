@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI商品详情页生图器｜青缇 AI Studio</title>
+    <meta
+      name="description"
+      content="上传产品图，自动生成商品主图、场景图、卖点图、详情页横幅和电商详情页文案。"
+    />
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./product-tool.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="回到官网首页">
+        <span class="brand-mark">Q</span>
+        <span>青缇 AI Studio</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="./index.html#services">服务</a>
+        <a href="./index.html#ladder">产品</a>
+        <a href="./product-tool.html">商品生图器</a>
+        <a href="./index.html#contact">预约</a>
+      </nav>
+      <a class="nav-cta" href="#generator">开始生成</a>
+    </header>
+
+    <main>
+      <section class="tool-hero section-panel">
+        <div class="tool-hero-copy">
+          <p class="eyebrow">AI Product Page Generator</p>
+          <h1>上传产品图，生成一整套商品详情页素材。</h1>
+          <p>
+            面向电商卖家、抖音小店商家和线下产品客户：自动生成商品标题、卖点、详情页结构、
+            主图、场景图、卖点图和详情页首屏横幅。
+          </p>
+          <div class="tool-hero-actions">
+            <a class="primary-button" href="#generator">上传产品图</a>
+            <a class="ghost-button" href="#outputs">查看输出内容</a>
+          </div>
+        </div>
+        <div class="tool-preview-card">
+          <div class="preview-topbar">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="preview-grid">
+            <div class="preview-main">商品主图</div>
+            <div>场景图</div>
+            <div>卖点图</div>
+            <div>详情页横幅</div>
+          </div>
+          <p>生成路径：产品分析 → 详情页结构 → 图片提示词 → 批量生图 → 素材包下载</p>
+        </div>
+      </section>
+
+      <section class="tool-output-strip" id="outputs" aria-label="输出内容">
+        <div>
+          <strong>8张图</strong>
+          <span>主图、场景图、卖点图、细节图、横幅</span>
+        </div>
+        <div>
+          <strong>详情页文案</strong>
+          <span>标题、定位、5条卖点、页面模块</span>
+        </div>
+        <div>
+          <strong>引流文案</strong>
+          <span>抖音口播/朋友圈承接话术</span>
+        </div>
+      </section>
+
+      <section class="generator-section" id="generator">
+        <div class="generator-heading">
+          <p class="eyebrow">Generator</p>
+          <h2>填写产品信息</h2>
+          <p>第一版先服务电商商品详情页。图片和文案由 AI 生成，最终发布前请人工核对。</p>
+        </div>
+
+        <form class="generator-card" id="productForm">
+          <div class="upload-panel" id="uploadPanel">
+            <input id="productImages" name="images" type="file" accept="image/jpeg,image/png,image/webp,image/gif" multiple />
+            <div>
+              <strong>上传 1-4 张产品图</strong>
+              <p>支持 jpg、png、webp、gif；单张不超过 10MB。建议上传清晰正面图和细节图。</p>
+              <button class="ghost-button" type="button" id="chooseImages">选择图片</button>
+            </div>
+          </div>
+
+          <div class="image-preview" id="imagePreview" aria-label="图片预览"></div>
+
+          <div class="form-grid">
+            <label>
+              产品名称 *
+              <input name="productName" maxlength="80" placeholder="例如：便携恒温水杯" required />
+            </label>
+            <label>
+              产品品类 *
+              <input name="category" maxlength="60" placeholder="例如：家居日用 / 美妆 / 数码配件" required />
+            </label>
+            <label>
+              目标人群 *
+              <input name="audience" maxlength="120" placeholder="例如：通勤女性、宝妈、办公室人群" required />
+            </label>
+            <label>
+              价格带
+              <input name="priceRange" maxlength="60" placeholder="例如：99-199元" />
+            </label>
+            <label class="wide-field">
+              核心卖点
+              <textarea name="sellingPoints" maxlength="500" placeholder="例如：便携、防漏、保温、颜值高、适合送礼"></textarea>
+            </label>
+            <label class="wide-field">
+              使用场景
+              <textarea name="scenes" maxlength="300" placeholder="例如：办公室、车内、通勤包、露营、礼物场景"></textarea>
+            </label>
+            <label class="wide-field">
+              视觉风格
+              <select name="style">
+                <option value="高级科技电商风">高级科技电商风</option>
+                <option value="小红书极简生活方式风">小红书极简生活方式风</option>
+                <option value="抖音爆款强对比风">抖音爆款强对比风</option>
+                <option value="轻奢礼盒质感风">轻奢礼盒质感风</option>
+                <option value="自然真实居家风">自然真实居家风</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="compliance-box">
+            <strong>合规提醒</strong>
+            <p>医疗、减肥、金融、功效类商品不要使用“治愈、稳赚、必瘦、永久有效”等夸大表达。AI生成内容仅作素材草稿。</p>
+          </div>
+
+          <div class="compliance-box">
+            <strong>部署提醒</strong>
+            <p>GitHub Pages 只托管静态页面。若要在公开网站真实生成图片，需要把后端接口单独部署，并配置商品生图器调用该后端地址。</p>
+          </div>
+
+          <button class="primary-button full-button" id="submitButton" type="submit">生成商品详情页素材包</button>
+          <p class="form-message" id="formMessage"></p>
+        </form>
+      </section>
+
+      <section class="job-section" id="jobSection" hidden>
+        <div class="progress-card">
+          <div class="progress-header">
+            <div>
+              <p class="eyebrow">Progress</p>
+              <h2 id="jobStage">等待生成</h2>
+            </div>
+            <strong id="jobProgressText">0%</strong>
+          </div>
+          <div class="progress-bar" aria-label="生成进度">
+            <span id="jobProgressBar"></span>
+          </div>
+          <ol class="step-list" id="stepList">
+            <li>分析产品</li>
+            <li>生成详情页结构</li>
+            <li>生成图片提示词</li>
+            <li>批量生图</li>
+            <li>整理素材包</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="result-section" id="resultSection" hidden>
+        <div class="section-heading split-heading">
+          <div>
+            <p class="eyebrow">Result</p>
+            <h2>生成结果预览</h2>
+          </div>
+          <div class="result-actions">
+            <a class="primary-button" id="downloadZip" href="#" target="_blank" rel="noreferrer">下载素材包</a>
+            <a class="ghost-button" href="./index.html#contact">加微信领取精修建议</a>
+          </div>
+        </div>
+
+        <div class="copy-card" id="copyCard"></div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+        <div class="detail-page-card" id="detailPageCard"></div>
+        <div class="copy-card" id="socialCard"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>青缇 AI Studio</span>
+      <span>商品详情页生图器｜AI商品图｜电商详情页文案</span>
+      <span>AI生成图和文案需人工核对，不代表平台背书。</span>
+    </footer>
+
+    <script src="./product-tool.js"></script>
+  </body>
+</html>
